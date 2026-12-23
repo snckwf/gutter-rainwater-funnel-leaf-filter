@@ -73,7 +73,7 @@ Pine needles and sand get through the slots: add a fine mesh at the tank inlet, 
 | Folder | Content |
 |---|---|
 | `stl/` | funnel and filter cap |
-| `downloads/` | both STL files in one zip |
+| `downloads/` | both STL files in one zip, and a preview STL with the two parts side by side |
 | `images/` | renders |
 
 Last modified: 23/12/2026
