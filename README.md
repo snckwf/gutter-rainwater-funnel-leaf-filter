@@ -9,7 +9,7 @@
 
 A two-part funnel that goes through the bottom of a gutter and sends rainwater to a tank through a standard garden hose. The filter cap stops the leaves, is held by two flexible fins and comes out by hand for cleaning.
 
-> The filter cap was redesigned after one of the original fins broke at its base. **The cap with the new fins has not been printed yet.** Images are renders.
+> The filter cap was redesigned after one of the original fins broke at its base. Images are renders.
 
 ## What it does
 
@@ -76,7 +76,7 @@ Pine needles and sand get through the slots: add a fine mesh at the tank inlet, 
 | `downloads/` | both STL files in one zip, and a preview STL with the two parts side by side |
 | `images/` | renders |
 
-Last modified: 23/12/2026
+Last modified: 24/12/2026
 
 ## License
 
